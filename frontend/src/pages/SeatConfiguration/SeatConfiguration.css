@@ -1,0 +1,110 @@
+.seat-summary {
+  display: flex;
+  gap: 40px;
+  padding: 14px 16px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  margin-bottom: 20px;
+}
+.ss-col {
+  display: flex;
+  flex-direction: column;
+}
+.ss-cap {
+  font-size: 12px;
+  color: var(--text-muted);
+}
+.ss-val {
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.seat-map {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  position: relative;
+  padding-left: 8px;
+  border-left: 2px solid var(--border);
+}
+.seat-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.seat-rownum {
+  width: 18px;
+  color: var(--text-muted);
+  font-size: 12px;
+}
+.seat-pair {
+  display: flex;
+  gap: 8px;
+}
+.seat-aisle {
+  width: 40px;
+}
+.seat {
+  width: 34px;
+  height: 34px;
+  border-radius: 7px;
+  background: #fbf0c8;
+  border: 1px solid #f0e0a0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11px;
+  font-weight: 600;
+  color: #8a6d1f;
+}
+.seat-class-label {
+  text-align: right;
+  margin-top: 12px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text);
+}
+
+/* configure form */
+.section-pad {
+  padding: 16px;
+}
+.section.no-pad-foot .section-body {
+  padding: 0;
+}
+.seat-config-head {
+  display: grid;
+  grid-template-columns: 1fr 280px 40px;
+  gap: 14px;
+  font-size: 12px;
+  color: var(--text-muted);
+  padding: 0 2px 8px;
+}
+.seat-config-row {
+  display: grid;
+  grid-template-columns: 1fr 280px 40px;
+  gap: 14px;
+  align-items: center;
+  margin-bottom: 10px;
+}
+.row-chevron {
+  border: 1px solid var(--border-strong);
+  background: var(--surface);
+  border-radius: var(--radius-sm);
+  height: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-muted);
+}
+.add-class-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: none;
+  border: none;
+  color: var(--primary);
+  font-weight: 600;
+  font-size: 13px;
+  padding: 4px 0;
+}

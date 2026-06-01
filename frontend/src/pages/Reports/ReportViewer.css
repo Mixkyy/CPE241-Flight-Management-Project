@@ -1,0 +1,54 @@
+.report-back {
+  font-size: 12px;
+  color: var(--text-muted);
+  cursor: pointer;
+  margin-bottom: 6px;
+  display: inline-block;
+}
+.report-back:hover {
+  color: var(--primary);
+}
+.report-desc {
+  margin: 6px 0 0;
+  color: var(--text-muted);
+  font-size: 13px;
+  max-width: 720px;
+}
+
+.filter-card {
+  padding: 18px 20px;
+  margin-bottom: 16px;
+}
+.filter-title {
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin: 0 0 14px;
+}
+.filter-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 14px;
+}
+.filter-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 16px;
+}
+
+.result-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 18px;
+  border-bottom: 1px solid var(--border);
+  font-weight: 600;
+  font-size: 13px;
+}
+.result-head .muted {
+  font-weight: 500;
+  font-size: 12px;
+}

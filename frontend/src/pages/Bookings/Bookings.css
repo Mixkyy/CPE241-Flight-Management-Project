@@ -1,0 +1,267 @@
+/* ---- shared form bits ---- */
+.grid-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+.grid-4 {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+.form-actions {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 8px;
+}
+.section.no-pad .section-body {
+  padding: 0;
+}
+
+/* ---- list: passengers cell ---- */
+.pax-cell {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.pax-avatars {
+  display: flex;
+}
+.pax-avatars .avatar {
+  margin-left: -6px;
+  border: 2px solid #fff;
+}
+.pax-avatars .avatar:first-child {
+  margin-left: 0;
+}
+
+/* ---- booking detail ---- */
+.pax-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.pax-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.pax-name {
+  font-weight: 600;
+  color: var(--text);
+}
+.pax-meta {
+  font-size: 12px;
+  color: var(--text-muted);
+}
+.itinerary-table {
+  width: 100%;
+}
+.total-bar {
+  background: var(--navy-700);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 40px;
+  padding: 12px 18px;
+}
+.total-bar-label {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  opacity: 0.7;
+  margin-right: 8px;
+}
+.total-bar-value {
+  font-size: 18px;
+  font-weight: 700;
+}
+.total-bar-col {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+.total-bar-cap {
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  opacity: 0.7;
+}
+
+/* ---- add booking wizard ---- */
+.stepper-card {
+  padding: 18px 22px;
+  margin-bottom: 16px;
+}
+.step-card {
+  padding: 22px;
+}
+.trip-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+}
+.input-icon {
+  position: relative;
+}
+.input-icon svg {
+  position: absolute;
+  right: 11px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--text-muted);
+  pointer-events: none;
+}
+.counter {
+  display: flex;
+  align-items: center;
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  width: fit-content;
+}
+.counter button {
+  width: 34px;
+  height: 38px;
+  border: none;
+  background: var(--surface-alt);
+  font-size: 16px;
+  color: var(--text-soft);
+}
+.counter button:hover {
+  background: var(--border);
+}
+.counter span {
+  min-width: 48px;
+  text-align: center;
+  font-weight: 600;
+}
+
+.pax-num {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+.pax-badge {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: var(--primary);
+  color: #fff;
+  font-size: 11px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* flight result cards */
+.flight-results {
+  margin-top: 22px;
+}
+.results-title {
+  font-size: 14px;
+  margin-bottom: 12px;
+}
+.result-card {
+  display: grid;
+  grid-template-columns: 80px 1fr 80px 180px auto;
+  align-items: center;
+  gap: 18px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 16px 20px;
+  margin-bottom: 12px;
+}
+.result-time {
+  text-align: left;
+}
+.result-time.right {
+  text-align: right;
+  position: relative;
+}
+.result-time .time {
+  font-size: 18px;
+  font-weight: 700;
+}
+.result-time .ap {
+  font-size: 12px;
+  color: var(--text-muted);
+}
+.next-day {
+  position: absolute;
+  right: 0;
+  top: -12px;
+  font-size: 10px;
+  color: var(--red);
+}
+.result-path {
+  display: flex;
+  align-items: center;
+  color: var(--text-faint);
+}
+.result-path .line {
+  flex: 1;
+  height: 1px;
+  background: var(--border-strong);
+}
+.result-path .dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--text-faint);
+}
+.result-path .plane {
+  margin: 0 6px;
+  color: var(--text-soft);
+}
+.result-no {
+  font-weight: 700;
+  color: var(--primary);
+}
+.result-route {
+  font-size: 12px;
+  color: var(--text-soft);
+}
+.result-dur {
+  font-size: 12px;
+  color: var(--text-muted);
+}
+.select-btn {
+  justify-self: end;
+}
+
+/* payment method cards */
+.method-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+}
+.method-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 22px 12px;
+  background: var(--surface);
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius);
+  color: var(--text-soft);
+  font-size: 12.5px;
+  font-weight: 500;
+}
+.method-card:hover {
+  border-color: var(--border-strong);
+}
+.method-card-on {
+  border-color: var(--primary);
+  background: var(--primary-soft);
+  color: var(--primary);
+}
+.method-icon {
+  color: var(--text-soft);
+}
+.method-card-on .method-icon {
+  color: var(--primary);
+}
